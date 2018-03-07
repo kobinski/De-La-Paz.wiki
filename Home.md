@@ -1,4 +1,4 @@
-![](https://github.com/Obijuan/open-fpga-verilog-tutorial/raw/master/tutorial/doc/images/tutorial-fpga-logo.png)
+![](http://www.diariodigitalcolombiano.com/wp-content/uploads/2017/05/0fbaf374173d2ac038a4913a1017479a.jpg)
 
 # Aplicaccion para moviles de eventos, Party Events
 
@@ -17,10 +17,15 @@ Es un **tutorial incremental**, en el que los conceptos se van introduciendo pro
 El viaje comienza con la instalacion de Intellij idea community: un ordenador. Y termina con la creacion de una aplicacion. 
 
 ## Comunidad: Xamarin
-![](https://www.openprogrammer.info/wp-content/uploads/2015/11/xamarin-java-csharp.jpg)  (http://conceptodefinicion.de/wp-content/uploads/2016/02/Java1.jpg)
+![](https://www.openprogrammer.info/wp-content/uploads/2015/11/xamarin-java-csharp.jpg)  
 Diferentes enlances donde podras encotrar varias comunidades [1 Xamarin: explorando el codigo hibirido](https://developer.xamarin.com/es-es/) para conocer las últimas noticias, preguntar, compartir y colaborar en el desarrollo de software.
 2[Comunidad en github] (https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-sprint)
 3[Comunidad en Facebook] (https://www.facebook.com/groups/xamarindiplomadoitc/about/)
+## Comunidad: Java
+(http://conceptodefinicion.de/wp-content/uploads/2016/02/Java1.jpg)
+1[Java Hispano] (http://www.javahispano.org/espanha/)
+1[Java Facebook] (https://www.facebook.com/ProgramadoresJavaComunidad/)
+
 ## Repositorio
 
 [Repositorio con el código Java/Xamarin](https://github.com/kobinski/De-La-Paz)
@@ -29,5 +34,5 @@ Diferentes enlances donde podras encotrar varias comunidades [1 Xamarin: explora
 [De La Paz Peña Airam]https://github.com/kobinski/De-La-Paz) (De La Paz)
 
 ## Licencia
-![](https://creativecommons.org/images/deed/nc_white_x2.png)  
+
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)

@@ -19,8 +19,8 @@ El viaje comienza con la instalacion de Intellij idea community: un ordenador. Y
 ## Comunidad: Xamarin
 ![](https://www.openprogrammer.info/wp-content/uploads/2015/11/xamarin-java-csharp.jpg)  
 Diferentes enlances donde podras encotrar varias comunidades [ Xamarin: explorando el codigo hibirido](https://developer.xamarin.com/es-es/) para conocer las últimas noticias, preguntar, compartir y colaborar en el desarrollo de software.
-[Comunidad en github] (https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-sprint)
-[Comunidad en Facebook] (https://www.facebook.com/groups/xamarindiplomadoitc/about/)
+[ Comunidad en github](https://github.com/xamarin/Xamarin.Forms/issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-sprint)
+[ Comunidad en Facebook](https://www.facebook.com/groups/xamarindiplomadoitc/about/)
 ## Comunidad: Java
 ![](http://conceptodefinicion.de/wp-content/uploads/2016/02/Java1.jpg)
 1[Java Hispano] (http://www.javahispano.org/espanha/)

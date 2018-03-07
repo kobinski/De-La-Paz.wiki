@@ -23,8 +23,8 @@ Diferentes enlances donde podras encotrar varias comunidades [ Xamarin: exploran
 [ Comunidad en Facebook](https://www.facebook.com/groups/xamarindiplomadoitc/about/)
 ## Comunidad: Java
 ![](http://conceptodefinicion.de/wp-content/uploads/2016/02/Java1.jpg)
-1[Java Hispano] (http://www.javahispano.org/espanha/)
-1[Java Facebook] (https://www.facebook.com/ProgramadoresJavaComunidad/)
+[ Java Hispano](http://www.javahispano.org/espanha/)
+[ Java Facebook](https://www.facebook.com/ProgramadoresJavaComunidad/)
 
 ## Repositorio
 

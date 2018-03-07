@@ -31,7 +31,7 @@ Diferentes enlances donde podras encotrar varias comunidades [ Xamarin: exploran
 [Repositorio con el código Java/Xamarin](https://github.com/kobinski/De-La-Paz)
 
 ## Autor
-[De La Paz Peña Airam]https://github.com/kobinski/De-La-Paz) (De La Paz)
+[ De La Paz Peña Airam](https://github.com/kobinski/De-La-Paz) (De La Paz)
 
 ## Licencia
 

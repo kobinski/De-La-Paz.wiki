@@ -35,4 +35,4 @@ Diferentes enlances donde podras encotrar varias comunidades [ Xamarin: exploran
 
 ## Licencia
 
-Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png)

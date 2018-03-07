@@ -36,3 +36,21 @@ Diferentes enlances donde podras encotrar varias comunidades [ Xamarin: exploran
 ## Licencia
 ![](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png) 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+## Agradecimientos
+* Este tutorial no habría sido posible sin las increibles herramientas libres. Representan un avance espectacular para el patrimonio tecnólogico de la humanidad ¡Muchísimas gracias! 
+* A **Jhonatan Perez Exposito**, por las increibles herramientas aportadas y sus consejos para aprender ¡Muchas Gracias!
+* A **Ruben Monclus Hernandez**, por las increibles herramientas aportadas y sus consejos para aprender ¡Muchas Gracias!
+* Por ultimo **A los compañeros del CIP y del Cesar**, por los increibles consejos aportados y su ayuda ¡Muchas Gracias!
+
+## FAQs
+* **¿Por que intellij?**  
+ Es un potente framework que integra muchas herramientas, su manejo es intuitivo y facil.
+ * **¿Por que Xamarin?**  
+ Es de lo mejores lenguajes para desarrollar aplicaciones hibridas para diferentes plataformas. Tiene detras un gran soporte y comunidad que ayuda al desarrollo de aplicaciones y herramientas.
+ Se trabaja en c# que es un lenguaje parecido a Java, que para aquellos que trabajen con Java les sera mas facil adaptarse a este lenguaje.
+ Su framework es el visual studio tambien es una herramienta muy potente algo pesada pero va genial.
+  * **¿Que hace la aplicacion?**
+La idea de esta aplicación que cuando os avisen  para un plan o propongáis un plan, para la familia amigos etc,
+ puedas crear el evento avisar a aquellas personas a las que quieras, 
+ que puedan aceptar ir o no ir y el día del evento te avisa con una notificación.  

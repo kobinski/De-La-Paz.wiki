@@ -2,7 +2,7 @@
 
 ### Indice:
 1. [Descripción](##Descripción)
-1. [Comunidad Xamarin](##Comunidad: Xamarin)
+1. [Comunidad Xamarin](##Comunidad-Xamarin)
 1. [Comunidad Java](##Comunidad: Java)
 1. [Repositorio](##Repositorio)
 1. [Autor](##Autor)

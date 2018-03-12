@@ -57,13 +57,16 @@ La idea de esta aplicación que cuando os avisen  para un plan o propongáis un 
 
  ## Manual de usuario
 * **Descripción de la aplicacion**
+
  La aplicacion Party Events es una aplicacion para smartphones de android e ios. En el caso de Android funciona apartir de la version 4.4 hasta la actual.
  La aplicacion es hibrida, la funcion de la aplicacion es poder crear eventos de ocios, poder anotar las fechas y compartirlas con la gente que se quiera invitar.
  
-* ** Descarga de la aplicacion**
+* **Descarga de la aplicacion**
+
  Se puede descargar de los canales oficiales, en el caso de Android desde  play store, una vez descargada se puede usar la aplicacion perfectamente. 
  
 * **Navegacion de la aplicacion**
+
  La pantalla de inicio puedes ver directamente los eventos que hayas creado, o te hayan invitado y tu has aceptado ir, puedes un boton que poner crear,
  si pulsas en el te cambiara de pantalla es para crear un nuevo evento.
  

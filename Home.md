@@ -3,13 +3,13 @@
 ### Indice:
 1. [Descripción](##Descripción)
 1. [Comunidad Xamarin](##Comunidad-Xamarin)
-1. [Comunidad Java](##Comunidad: Java)
+1. [Comunidad Java](##Comunidad-Java)
 1. [Repositorio](#Repositorio)
 1. [Autor](##Autor)
 1. [Licencia](##Licencia)
 1. [Agradecimientos](##Agradecimientos)
 1. [FAQs](##FAQs)
-1. [Manual de usuario](##Manual de usuario)
+1. [Manual de usuario](##Manual-de-usuario)
 
 # Aplicaccion para moviles de eventos, Party Events
 
@@ -37,7 +37,7 @@ Diferentes enlances donde podras encotrar varias comunidades [ Xamarin: exploran
 [ Java Hispano](http://www.javahispano.org/espanha/)
 [ Java Facebook](https://www.facebook.com/ProgramadoresJavaComunidad/)
 
-# Repositorio
+## Repositorio
 
 [Repositorio con el código Java/Xamarin](https://github.com/kobinski/De-La-Paz)
 

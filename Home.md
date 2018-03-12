@@ -37,7 +37,7 @@ Diferentes enlances donde podras encotrar varias comunidades [ Xamarin: exploran
 [ Java Hispano](http://www.javahispano.org/espanha/)
 [ Java Facebook](https://www.facebook.com/ProgramadoresJavaComunidad/)
 
-## Repositorio
+# Repositorio
 
 [Repositorio con el código Java/Xamarin](https://github.com/kobinski/De-La-Paz)
 
